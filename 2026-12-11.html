@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>THE GHOST WINERY 第3回 Selosse編</title>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="THE GHOST WINERY 第3回 Selosse編">
+<meta name="twitter:description" content="「Selosse school」の大半は影響だった。勤務歴で確認できた派生は第1世代6件、第2世代0件。その細い系譜をたどる。">
+<meta name="twitter:image" content="https://sunrise28000.github.io/the-ghost-winery/images/2026-12-11.jpg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="THE GHOST WINERY 第3回 Selosse編">
+<meta property="og:description" content="「Selosse school」の大半は影響だった。勤務歴で確認できた派生は第1世代6件、第2世代0件。その細い系譜をたどる。">
+<meta property="og:url" content="https://sunrise28000.github.io/the-ghost-winery/2026-12-11.html">
+<meta property="og:image" content="https://sunrise28000.github.io/the-ghost-winery/images/2026-12-11.jpg">
+<style>
+:root{
+  --burgundy:#4a1220; --burgundy-2:#641a2c; --wine:#7a2238;
+  --gold:#b08d3e; --gold-soft:#d9c08a;
+  --cream:#f7f1e3; --paper:#fdfaf2; --ink:#2b2118; --muted:#7a6a58;
+  --line:#e2d5ba;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);
+  font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",Georgia,serif;
+  line-height:1.9;font-size:16.5px;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+a{color:var(--wine);text-underline-offset:3px}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px 72px}
+
+/* masthead */
+.masthead{background:linear-gradient(180deg,#380c17,var(--burgundy) 70%,var(--burgundy-2));
+  color:var(--cream);text-align:center;padding:54px 20px 44px;
+  border-bottom:3px double var(--gold)}
+.series{letter-spacing:.42em;font-size:12px;color:var(--gold-soft);text-indent:.42em;margin:0 0 14px}
+h1{margin:0;font-size:clamp(30px,6.4vw,52px);font-weight:600;letter-spacing:.06em;line-height:1.35}
+h1 .no{color:var(--gold-soft)}
+.subtitle{margin:16px 0 0;color:#e8dcc2;font-size:14px;letter-spacing:.14em}
+.rule{width:120px;height:1px;background:var(--gold);margin:22px auto 0;position:relative}
+.rule::after{content:"◆";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  color:var(--gold);font-size:9px;background:var(--burgundy);padding:0 8px}
+
+.hero{margin:34px 0 8px}
+.hero img{display:block;width:100%;height:auto;border:1px solid var(--gold-soft);
+  outline:6px solid var(--paper);box-shadow:0 14px 34px rgba(74,18,32,.22)}
+.hero figcaption{font-size:12.5px;color:var(--muted);text-align:center;margin-top:12px;letter-spacing:.08em}
+
+.lead{font-size:clamp(17px,2.6vw,19.5px);line-height:2.05;margin:34px 0 8px;
+  padding:26px 28px;background:var(--paper);border:1px solid var(--line);
+  border-top:3px solid var(--gold)}
+.lead::first-letter{font-size:1.6em;color:var(--wine);font-weight:600}
+
+h2{font-size:clamp(21px,4vw,27px);font-weight:600;color:var(--burgundy);
+  margin:56px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--gold-soft);
+  letter-spacing:.04em;line-height:1.5}
+h2 .en{color:var(--gold);font-size:.62em;letter-spacing:.28em;display:block;margin-bottom:4px}
+p{margin:0 0 18px}
+strong{color:var(--burgundy-2)}
+
+/* tables */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:22px 0;
+  border:1px solid var(--line);background:var(--paper)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px;line-height:1.7}
+caption{text-align:left;padding:12px 16px 4px;color:var(--muted);font-size:12.5px;letter-spacing:.1em}
+th,td{padding:12px 16px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}
+thead th{background:var(--burgundy);color:var(--cream);border-top:none;font-weight:600;letter-spacing:.08em;white-space:nowrap}
+tbody th{font-weight:600;color:var(--burgundy-2);white-space:nowrap}
+tbody tr:nth-child(even){background:#faf4e6}
+td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* genealogy */
+.tree{background:var(--burgundy);color:#f1e6cd;padding:30px 30px 24px;margin:22px 0;
+  border:1px solid var(--gold);overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tree pre{margin:0;font-family:inherit;font-size:15px;line-height:2.05;white-space:pre}
+.tree .root{color:var(--gold-soft);font-size:17px;letter-spacing:.05em}
+.tree .note{margin:16px 0 0;padding-top:14px;border-top:1px solid rgba(217,192,138,.4);
+  color:var(--gold-soft);font-size:14px;letter-spacing:.06em}
+
+/* producer entries */
+.producer{background:var(--paper);border:1px solid var(--line);padding:26px 28px 10px;margin:0 0 22px;position:relative}
+.producer .rank{position:absolute;top:-14px;left:20px;background:var(--burgundy);color:var(--gold-soft);
+  font-size:12.5px;letter-spacing:.2em;padding:3px 14px 3px 16px}
+.producer h3{margin:6px 0 12px;font-size:20px;color:var(--burgundy);font-weight:600;line-height:1.55}
+.producer h3 .place{font-size:14px;color:var(--muted);font-weight:400;letter-spacing:.05em}
+
+/* ranking */
+.ranking{list-style:none;margin:22px 0;padding:0;counter-reset:rk}
+.ranking li{counter-increment:rk;display:flex;gap:18px;align-items:baseline;
+  padding:15px 6px;border-bottom:1px solid var(--line)}
+.ranking li::before{content:counter(rk);font-size:26px;color:var(--gold);font-weight:600;
+  min-width:34px;text-align:center;line-height:1}
+.ranking .name{font-weight:600;color:var(--burgundy-2);white-space:nowrap}
+.ranking .comment{color:#4c3f31}
+.picks{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0}
+.pick{background:var(--paper);border:1px solid var(--gold-soft);padding:22px 24px 8px}
+.pick h3{margin:0 0 10px;font-size:14px;letter-spacing:.18em;color:var(--gold);font-weight:600}
+.pick p{font-size:15.5px}
+
+.closing{font-size:17.5px;line-height:2.05;margin-top:48px;padding:28px;
+  background:linear-gradient(180deg,var(--paper),#f8f0dc);border:1px solid var(--line);
+  border-bottom:3px solid var(--gold)}
+
+.sources{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.8}
+.sources li{padding:9px 2px;border-bottom:1px dotted var(--line);word-break:break-all}
+.sources a{display:inline-block;padding:4px 0;min-height:32px}
+
+footer{margin-top:64px;padding:30px 20px calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:var(--burgundy);color:#e8dcc2;text-align:center;font-size:13px;letter-spacing:.08em;line-height:2}
+footer .ft{color:var(--gold-soft);letter-spacing:.3em;font-size:12px}
+
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 16px 56px}
+  .lead,.closing{padding:22px 20px}
+  .producer{padding:24px 20px 6px}
+  .tree{padding:24px 20px 20px}
+  .tree pre{font-size:13.5px}
+  .picks{grid-template-columns:1fr}
+  .ranking li{gap:12px;flex-wrap:wrap}
+  .ranking .name{white-space:normal}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <p class="series">THE GHOST WINERY</p>
+  <h1><span class="no">第3回</span> Selosse編</h1>
+  <p class="subtitle">調査日 2026年12月11日 ／ The Weekly Pour</p>
+  <div class="rule" aria-hidden="true"></div>
+</header>
+
+<main class="wrap">
+
+  <figure class="hero">
+    <img src="https://sunrise28000.github.io/the-ghost-winery/images/2026-12-11.jpg"
+         alt="THE GHOST WINERY 第3回 Selosse編のイラスト">
+    <figcaption>THE GHOST WINERY 第3回 Selosse編</figcaption>
+  </figure>
+
+  <p class="lead">「Selosse school」という言葉は便利すぎる。勤務・研修の記録で裏が取れた派生は第1世代6件だけ、第2世代は0件だった。残りは助言、友情、セラーの貸し借り。影響の広さと系譜の細さ、その落差が今回の話である。</p>
+
+  <h2><span class="en">THE MOTHER ESTATE</span>母体 Jacques Selosse（Avize）</h2>
+  <p>Jacques Selosseが1949年にAvizeで始めた畑を、息子Anselmeが1974年に手伝い始め、1980年に引き継いだ。Beauneで学んだAnselmeは樽発酵、遅摘み、低ドサージュ、1986年開始のソレラSubstanceを持ち込んだ。現在は息子Guillaumeが率いる（2012年合流、交代年は2018年／2020年と資料で揺れる）。畑は8.3ha・54区画、生産は年5万本前後。割当販売が中心で、買う側に選択肢はほぼない。</p>
+
+  <div class="table-scroll">
+    <table>
+      <caption>基準点（スコア・価格）</caption>
+      <thead>
+        <tr><th scope="col">キュヴェ</th><th scope="col">スコア</th><th scope="col">価格・備考</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Initial NV（2018ベース）</th>
+          <td class="num">Wine Advocate 95点（2024年12月）</td>
+          <td>K&amp;L $595.99（2026年12月11日確認）</td>
+        </tr>
+        <tr>
+          <th scope="row">Substance NV</th>
+          <td class="num">Wine Advocate 99点（2024年12月）</td>
+          <td>K&amp;L $979.99（同日確認）</td>
+        </tr>
+        <tr>
+          <th scope="row">V.O. NV</th>
+          <td class="num">Jeb Dunnuck 97点（2024年12月）</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <th scope="row">日本</th>
+          <td>Initial NV ¥128,000（Bottles Japan、2026年12月11日確認）</td>
+          <td>輸入元はKinoshita Internationalと伝わるが一次確認はできていない</td>
+        </tr>
+        <tr>
+          <th scope="row">Guillaume Selosse個人名義</th>
+          <td colspan="2">Au Dessus du Gros Mont（2009年〜、年約600本）、Largillier（2012年〜）</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2><span class="en">GENEALOGY</span>系譜図</h2>
+  <div class="tree" role="img" aria-label="Jacques Selosseから派生した第1世代6件の系譜図。第2世代は勤務歴で確認できた派生なし。">
+<pre><span class="root">Jacques Selosse（Avize）</span>
+├─ Michel Fallon（右腕20〜30年）→ Champagne Michel Fallon
+├─ Jérôme Prévost（1990年代半ば勤務、1998〜2001年セラー借用）→ La Closerie
+├─ Frédéric Minière（1990年代後半stage）→ Minière F&amp;R
+├─ Olivier Collin（2001年短期stage）→ Ulysse Collin
+├─ Alexandre Chartogne（2006年帰郷前stage）→ Chartogne-Taillet
+└─ Quentin Vincey（時期未確認）→ Domaine Vincey</pre>
+    <p class="note">第2世代：勤務歴で確認できた派生なし</p>
+  </div>
+
+  <h2><span class="en">FIRST GENERATION</span>第1世代 6件</h2>
+
+  <article class="producer">
+    <span class="rank">No. 1</span>
+    <h3>Michel Fallon — Champagne Michel Fallon <span class="place">（Avize）</span></h3>
+    <p>Anselmeの右腕として20年とも30年とも伝わる（年数は資料で食い違う）。2008年に許しを得てAvizeの果実を分けてもらい、Selosseのセラーで醸造を始めた。Ozanneは約10ヴィンテージの継続的リザーヴで、年600〜800本程度。母体に最も近い1件はこれだ。ただし入手は母体並みに難しい。Ozanne（2017年5月デゴルジュ）はWilliam Kelley 95点（Berry Bros. &amp; Rudd掲載）。</p>
+  </article>
+
+  <article class="producer">
+    <span class="rank">No. 2</span>
+    <h3>Jérôme Prévost — La Closerie <span class="place">（Gueux）</span></h3>
+    <p>1990年代半ばにSelosseで働き、1998年の初ヴィンテージから2001年までAvizeのセラーで造った。Les Béguines約2.2haの古木Meunier主体で、品種の格を上げた。Les Béguines LC19はWine Advocate 97点（2023年12月）。日本小売での在庫は今回確認できなかった。</p>
+  </article>
+
+  <article class="producer">
+    <span class="rank">No. 3</span>
+    <h3>Olivier Collin — Ulysse Collin <span class="place">（Congy）</span></h3>
+    <p>2001年の短期stage（6週間〜3か月と資料で幅がある）だけ。それでこの完成度なのだから、研修期間と実力は比例しない。Pommeryに貸していた畑を取り戻し2004年初醸造。Les Pierrières NV（2021ベース）はWine Advocate 97点。日本の小売在庫は見つからず、飲食店リストでLes Pierrières 2018が¥77,000。</p>
+  </article>
+
+  <article class="producer">
+    <span class="rank">No. 4</span>
+    <h3>Alexandre Chartogne — Chartogne-Taillet <span class="place">（Merfy）</span></h3>
+    <p>2006年に家業へ戻る前にAvizeでstage。期間は未確認。Sainte Anne NV（2022ベース）はVinous 92点、K&amp;Lで$69.99（2026年12月11日確認）。日本ではLes Barres 2020が¥25,890（うきうきワインの玉手箱、同日確認）。系譜の中で、値段と入手しやすさの釣り合いが一番取れている。</p>
+  </article>
+
+  <article class="producer">
+    <span class="rank">No. 5</span>
+    <h3>Frédéric Minière — Minière F&amp;R <span class="place">（Hermonville）</span></h3>
+    <p>Avizeの学校の後、Anselmeのもとで複数回のstage。キュヴェ名Influenceはその謝意だという。家業は1919年創業、2005年に兄弟で継承。Influence NV（2022ベース）はWine Advocate 93点、Millesima UKで£41.70。日本での販売は今回確認できなかった。</p>
+  </article>
+
+  <article class="producer">
+    <span class="rank">No. 6</span>
+    <h3>Quentin Vincey — Domaine Vincey <span class="place">（Oger）</span></h3>
+    <p>Selosseで働いたとK&amp;Lが伝えるが、時期も期間も未確認。根拠は小売店の記述1件なので、扱いは慎重に。2014年に協同組合を離れて自家瓶詰めを開始し、Oger 2018はVinous 92点。K&amp;L掲載はOger NV $79。</p>
+  </article>
+
+  <h2><span class="en">SECOND GENERATION</span>第2世代は0件だった</h2>
+  <p>上記6件の元で働いて独立した造り手は、今回の調査では確認できなかった。近い例はBenoît Doussot（Clandestin）で、2016〜2020年にVouette et Sorbéeで働いた。ただしBertrand Gautherot自身はSelosseの従業員ではなく友人で、自家瓶詰めを勧めた側。系譜には入れない。Chartogne-TailletやUlysse Collin出身の独立例も、勤務歴を裏付ける出典は見つからなかった。ない、とは言い切れない。見つからなかった、が正確なところだ。</p>
+
+  <h2><span class="en">OUTSIDE THE LINEAGE</span>系譜の外側（影響・助言・友情）</h2>
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr><th scope="col">造り手</th><th scope="col">Selosseとの関係</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Adrien Dhondt（Dhondt-Grellet）</th>
+          <td>独学。Anselmeの助言と影響を本人が明言。Les Terres Fines 2022 ¥14,278（うきうきワインの玉手箱、2026年12月11日確認）</td>
+        </tr>
+        <tr>
+          <th scope="row">Bertrand Gautherot（Vouette et Sorbée）</th>
+          <td>友人。穂木の授受はあるが勤務ではない</td>
+        </tr>
+        <tr>
+          <th scope="row">Pascal Agrapart（Agrapart）</th>
+          <td>同時代の隣人。弟子ではない</td>
+        </tr>
+        <tr>
+          <th scope="row">David Léclapart</th>
+          <td>勤務先はLeclerc-Briant。Selosseは比較対象</td>
+        </tr>
+        <tr>
+          <th scope="row">Aurélien Suenen / Étienne Calsac / Aurélien Lurquin / Émilien Feneuil</th>
+          <td>Selosse勤務の出典を確認できず未確認として除外</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2><span class="en">RANKING</span>ランキング（軽めに）</h2>
+  <ol class="ranking">
+    <li><span class="name">Ulysse Collin</span><span class="comment">短期stage組で最高到達点。97点。ただし買えない</span></li>
+    <li><span class="name">La Closerie</span><span class="comment">Meunier単一畑で97点。系譜の古参</span></li>
+    <li><span class="name">Michel Fallon</span><span class="comment">母体に最も近い。生産量が壁</span></li>
+    <li><span class="name">Chartogne-Taillet</span><span class="comment">味と値段と入手性のバランスは最良</span></li>
+    <li><span class="name">Minière F&amp;R</span><span class="comment">£41.70で93点。日本に入れば面白い</span></li>
+    <li><span class="name">Domaine Vincey</span><span class="comment">根拠が薄い分、順位も控えめに</span></li>
+  </ol>
+
+  <div class="picks">
+    <div class="pick">
+      <h3>母体に最も近い1件</h3>
+      <p>Michel Fallon Ozanne</p>
+    </div>
+    <div class="pick">
+      <h3>今のうちに買える1本</h3>
+      <p>Chartogne-Taillet Sainte Anne（K&amp;L $69.99）。日本で買うならLes Barres 2020 ¥25,890。系譜の外まで広げるならDhondt-Grellet Les Terres Fines 2022 ¥14,278が現実解で、値段は母体Initialの約9分の1。</p>
+    </div>
+  </div>
+
+  <p class="closing">Selosseの本当の遺産は、従業員の分派ではなく、家族ドメーヌの世代交代を各地で後押ししたことにある。系譜図は細い。だが、その細さ自体がこの母体の性格をよく表している。</p>
+
+  <h2><span class="en">SOURCES</span>出典（2026年12月11日に読んだページ）</h2>
+  <ul class="sources">
+    <li><a href="https://www.selosse-lesavises.com/en/le-domaine-jacques-selosse/">https://www.selosse-lesavises.com/en/le-domaine-jacques-selosse/</a></li>
+    <li><a href="https://www.winespectator.com/articles/getting-deep-with-champagne-legend-anselme-selosse">https://www.winespectator.com/articles/getting-deep-with-champagne-legend-anselme-selosse</a></li>
+    <li><a href="https://www.vinsetmillesimes.com/en/7818-la-closerie">https://www.vinsetmillesimes.com/en/7818-la-closerie</a></li>
+    <li><a href="https://www.mwines.com/pcs-offers/michel-fallon-le-sentier-levraux/">https://www.mwines.com/pcs-offers/michel-fallon-le-sentier-levraux/</a></li>
+    <li><a href="https://ruepinard.com/en/wine/producer.michel-fallon">https://ruepinard.com/en/wine/producer.michel-fallon</a></li>
+    <li><a href="https://www.bbr.com/products-10008403102-champagne-michel-fallon-ozanne-blanc-de-blancs-grand-cru-brut-base-2020">https://www.bbr.com/products-10008403102-champagne-michel-fallon-ozanne-blanc-de-blancs-grand-cru-brut-base-2020</a></li>
+    <li><a href="http://racines.co.jp/rccms/wp-content/uploads/2014/11/France-Champagne-Olivier-Collin-the-Artist-of-Congy_EN.pdf">http://racines.co.jp/rccms/wp-content/uploads/2014/11/France-Champagne-Olivier-Collin-the-Artist-of-Congy_EN.pdf</a></li>
+    <li><a href="https://flatiron-wines.com/blogs/producers/chartogne-taillet">https://flatiron-wines.com/blogs/producers/chartogne-taillet</a></li>
+    <li><a href="https://champagner.com/en/growers/miniere-f-et-r/">https://champagner.com/en/growers/miniere-f-et-r/</a></li>
+    <li><a href="https://flatiron-wines.com/blogs/producers/domaine-vincey">https://flatiron-wines.com/blogs/producers/domaine-vincey</a></li>
+    <li><a href="https://www.realwines.com.au/dhondt-grellet.html">https://www.realwines.com.au/dhondt-grellet.html</a></li>
+    <li><a href="https://www.polanerselections.com/producers/clandestin/">https://www.polanerselections.com/producers/clandestin/</a></li>
+    <li><a href="https://bottlesjapan.com/collections/sparkling-wine/products/jacques-selosse-initial-nv-disgorged-2018-750ml">https://bottlesjapan.com/collections/sparkling-wine/products/jacques-selosse-initial-nv-disgorged-2018-750ml</a></li>
+  </ul>
+
+</main>
+
+<footer>
+  <div class="ft">THE GHOST WINERY</div>
+  THE GHOST WINERY 第3回 Selosse編 ／ 調査日 2026年12月11日<br>
+  価格・在庫は確認日時点。CellarTracker評価は今回確認していない。
+</footer>
+
+</body>
+</html>
