@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="THE GHOST WINERY 第4回 Araujo Estate編">
+<meta name="twitter:description" content="Eisele Vineyardの系譜は組織より一人の醸造家で広がった。Françoise PeschonとNigel Kinsmanを軸に派生8件と第2世代を検証する。">
+<meta name="twitter:image" content="https://sunrise28000.github.io/the-ghost-winery/images/2026-12-18.jpg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="THE GHOST WINERY 第4回 Araujo Estate編">
+<meta property="og:description" content="Eisele Vineyardの系譜は組織より一人の醸造家で広がった。Françoise PeschonとNigel Kinsmanを軸に派生8件と第2世代を検証する。">
+<meta property="og:url" content="https://sunrise28000.github.io/the-ghost-winery/2026-12-18.html">
+<meta property="og:image" content="https://sunrise28000.github.io/the-ghost-winery/images/2026-12-18.jpg">
+<title>THE GHOST WINERY 第4回 Araujo Estate編</title>
+<style>
+  :root{
+    --cream:#faf5ea;
+    --cream-deep:#f3ead7;
+    --paper:#fffdf7;
+    --burgundy:#5c1220;
+    --burgundy-soft:#7a2233;
+    --gold:#b08a3c;
+    --gold-light:#d8bc7e;
+    --ink:#2b2118;
+    --ink-soft:#57493a;
+    --line:#e0d2b4;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",YuGothic,"Noto Sans JP",sans-serif;
+    font-size:16.5px;
+    line-height:1.95;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  .page{
+    max-width:820px;
+    margin:0 auto;
+    padding:0 28px 72px;
+  }
+  /* ---------- Masthead ---------- */
+  header{
+    text-align:center;
+    padding:56px 0 0;
+  }
+  header::before{
+    content:"";
+    display:block;
+    width:64px;
+    height:3px;
+    margin:0 auto 30px;
+    background:linear-gradient(90deg,var(--gold-light),var(--gold),var(--gold-light));
+  }
+  h1{
+    margin:0;
+    font-family:Georgia,"Times New Roman","Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif;
+    font-weight:700;
+    font-size:clamp(27px,5.4vw,42px);
+    line-height:1.35;
+    letter-spacing:.04em;
+    color:var(--burgundy);
+  }
+  .date{
+    margin:16px 0 0;
+    font-size:13.5px;
+    letter-spacing:.22em;
+    color:var(--gold);
+    font-weight:600;
+  }
+  .hero{
+    margin:36px 0 0;
+  }
+  .hero img{
+    display:block;
+    width:100%;
+    height:auto;
+    border:1px solid var(--line);
+    outline:1px solid var(--paper);
+    outline-offset:-6px;
+    background:var(--cream-deep);
+  }
+  /* ---------- Lead ---------- */
+  .lead{
+    margin:40px 0 0;
+    font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif;
+    font-size:18.5px;
+    line-height:2.05;
+    color:var(--ink);
+  }
+  .lead::first-letter{
+    font-size:2.6em;
+    line-height:1;
+    float:left;
+    padding:6px 12px 0 0;
+    color:var(--burgundy);
+    font-weight:700;
+  }
+  /* ---------- Sections ---------- */
+  section{margin-top:58px}
+  h2{
+    margin:0 0 26px;
+    padding-bottom:14px;
+    border-bottom:1px solid var(--line);
+    position:relative;
+    font-family:Georgia,"Times New Roman","Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif;
+    font-size:clamp(20px,3.6vw,26px);
+    font-weight:700;
+    line-height:1.5;
+    letter-spacing:.03em;
+    color:var(--burgundy);
+  }
+  h2::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-1px;
+    width:72px;
+    height:2px;
+    background:var(--gold);
+  }
+  p{margin:0 0 1.4em}
+  p:last-child{margin-bottom:0}
+  /* ---------- Tables ---------- */
+  .table-label{
+    margin:30px 0 12px;
+    font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif;
+    font-weight:700;
+    color:var(--burgundy-soft);
+    letter-spacing:.06em;
+  }
+  .table-wrap{
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+    border:1px solid var(--line);
+    background:var(--paper);
+    margin-bottom:26px;
+  }
+  table{
+    border-collapse:collapse;
+    width:100%;
+    min-width:640px;
+    font-size:14.5px;
+    line-height:1.75;
+  }
+  table.narrow{min-width:560px}
+  td{
+    padding:13px 16px;
+    border-bottom:1px solid var(--line);
+    vertical-align:top;
+  }
+  tr:last-child td{border-bottom:none}
+  td:first-child{
+    font-family:Georgia,"Times New Roman","Hiragino Mincho ProN","Yu Mincho",serif;
+    font-weight:700;
+    color:var(--burgundy);
+    white-space:nowrap;
+  }
+  tbody tr:nth-child(even){background:#fbf6ea}
+  /* ---------- Genealogy ---------- */
+  pre{
+    margin:0 0 22px;
+    padding:26px 28px;
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+    background:var(--burgundy);
+    color:#f5ead2;
+    border:1px solid #47101b;
+    box-shadow:inset 0 0 0 1px rgba(216,188,126,.35);
+    font-family:ui-monospace,"SF Mono",Menlo,Consolas,"Hiragino Kaku Gothic ProN",monospace;
+    font-size:14px;
+    line-height:1.9;
+  }
+  /* ---------- Entries ---------- */
+  .entry{margin-top:38px}
+  .entry:first-of-type{margin-top:0}
+  h3{
+    margin:0 0 10px;
+    font-family:Georgia,"Times New Roman","Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif;
+    font-size:19px;
+    font-weight:700;
+    line-height:1.55;
+    color:var(--burgundy);
+  }
+  /* ---------- Ranking ---------- */
+  ol.ranking{
+    margin:0 0 30px;
+    padding:0;
+    list-style:none;
+    counter-reset:rank;
+    border-top:1px solid var(--line);
+  }
+  ol.ranking li{
+    counter-increment:rank;
+    position:relative;
+    padding:15px 8px 15px 58px;
+    border-bottom:1px solid var(--line);
+    line-height:1.8;
+  }
+  ol.ranking li::before{
+    content:counter(rank);
+    position:absolute;
+    left:8px;
+    top:14px;
+    width:34px;
+    height:34px;
+    border:1px solid var(--gold);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:16px;
+    font-weight:700;
+    color:var(--burgundy);
+    background:var(--paper);
+  }
+  .verdict{
+    background:var(--cream-deep);
+    border:1px solid var(--line);
+    padding:24px 28px;
+    margin:0 0 30px;
+  }
+  .verdict p{margin-bottom:1em}
+  .closing{
+    font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif;
+    font-size:17.5px;
+    line-height:2.05;
+  }
+  /* ---------- Sources ---------- */
+  ul.sources{
+    margin:0;
+    padding:0;
+    list-style:none;
+  }
+  ul.sources li{border-bottom:1px dotted var(--line)}
+  ul.sources a{
+    display:flex;
+    align-items:center;
+    min-height:40px;
+    padding:7px 2px;
+    color:var(--burgundy-soft);
+    text-decoration:none;
+    font-size:13.5px;
+    line-height:1.6;
+    word-break:break-all;
+  }
+  ul.sources a:hover,ul.sources a:focus-visible{
+    color:var(--burgundy);
+    text-decoration:underline;
+    text-underline-offset:3px;
+  }
+  footer{
+    margin-top:64px;
+    text-align:center;
+  }
+  footer::before{
+    content:"";
+    display:block;
+    width:64px;
+    height:3px;
+    margin:0 auto;
+    background:linear-gradient(90deg,var(--gold-light),var(--gold),var(--gold-light));
+  }
+  @media (max-width:560px){
+    body{font-size:16px;line-height:1.9}
+    .page{padding:0 20px 56px}
+    header{padding-top:40px}
+    .lead{font-size:17.5px}
+    pre{padding:20px;font-size:13px}
+    .verdict{padding:20px}
+    ol.ranking li{padding-left:52px}
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header>
+    <h1>THE GHOST WINERY 第4回 Araujo Estate編</h1>
+    <p class="date">調査日：2026年12月18日</p>
+    <figure class="hero">
+      <img src="images/2026-12-18.jpg" alt="THE GHOST WINERY 第4回 Araujo Estate編のイラスト">
+    </figure>
+  </header>
+
+  <p class="lead">母体は2013年に売れた。なのに系譜はその後も伸びている。ただし枝の出方は偏っていて、確認できた第1世代8件のうち4件はFrançoise Peschon一人が醸造を担う。第2世代は厳密には0件で、Peschonのコンサルティング先まで広げてようやく2件。組織ではなく個人が遺伝子を運んだ回である。</p>
+
+  <section>
+    <h2>THE MOTHER ESTATE 母体 Araujo Estate / Eisele Vineyard（Calistoga）</h2>
+    <p>Calistoga東、Palisades山麓の38エーカー（実植栽は約31エーカーとの報道もある）。1880年代に植えられ、Cabernet Sauvignonは1964年から。Milton Eiseleが1969年に買い、Ridge（1971年）、Conn Creek（1974年）、Joseph Phelps（1975〜1991年）が畑名で出した。BartとDaphne Araujoが1990年に購入し、1991年が自社初ヴィンテージ。有機栽培1998年、バイオダイナミック2000年から。2013年7月にArtémis（Pinault家）へ売却され、Araujo名は2012年が最後、2013年からEisele Vineyard名になった。現在の醸造・栽培責任者は2013年加入のHélène Mingotとされる（2024年3月まで確認、交代報道なし）。</p>
+    <p>初期の醸造はコンサルタントのTony SoterとMia Klein。1993年にPeschonが入り、1996年に醸造責任者になった。Michel Rollandはブレンド助言のコンサルタント、David AbreuとSteve Matthiasson（2007年〜）は栽培コンサルタントで、いずれも従業員ではない。現場はPeschonのアシスタントから責任者になったMatt Taylor（2010年ヴィンテージ後に退職）、次いで2010年加入のNigel Kinsmanが担い、Kinsmanは売却後も2年半残った。</p>
+    <p class="table-label">基準点（スコア・価格）表：</p>
+    <div class="table-wrap">
+      <table>
+        <tbody>
+          <tr>
+            <td>Eisele Vineyard Cabernet Sauvignon 2023</td>
+            <td>Jeb Dunnuck 100点、Wine Advocate 99点（K&amp;L掲載）</td>
+            <td>K&amp;L $599.00（2026年12月18日確認）</td>
+          </tr>
+          <tr>
+            <td>Eisele Vineyard Cabernet Sauvignon 2021</td>
+            <td>The Wine Independent 100点、Jeb Dunnuck 98点</td>
+            <td>K&amp;L $629.95（同日確認）</td>
+          </tr>
+          <tr>
+            <td>Altagracia 2023</td>
+            <td>Jeb Dunnuck 95点、Wine Advocate 94点</td>
+            <td>Artisan Wine $164.99（同日確認）</td>
+          </tr>
+          <tr>
+            <td>日本</td>
+            <td>近年ヴィンテージの小売掲載は日本の小売検索で見つからず</td>
+            <td>2015年ハーフ瓶の掲載のみ確認、価格・在庫は未確認</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>生産は年約5,000ケースとされる（公式最新値は未確認）。販売はアロケーション中心で、旗艦は米国小売でも600ドル前後が相場になった。</p>
+  </section>
+
+  <section>
+    <h2>GENEALOGY 系譜図</h2>
+    <pre>Araujo Estate / Eisele Vineyard
+├─ Françoise Peschon（1993年加入、1996年〜醸造責任者）
+│   ├─ Drinkward Peschon（共同創業、2000〜2021年）
+│   ├─ VHR, Vine Hill Ranch（醸造責任者、2008年〜）
+│   ├─ Heimark Vineyard（醸造責任者、2016年〜）
+│   └─ Matt Morris Wines（醸造責任者、2017年〜）
+├─ Nigel Kinsman（2010年加入、売却後も2年半）
+│   └─ Kinsman Eades（共同創業、2016年初仕込み）
+├─ Matt Taylor（アシスタント→責任者、2010年後に退職）
+│   └─ Matt Taylor Wines / Ink Grade
+├─ Jennifer Williams（2002年収穫インターン）
+│   └─ Zeitgeist Cellars（共同創業、2005年〜）
+└─ Araujo家
+    └─ Accendo Cellars（2013年設立、白Peschon／赤Kinsman、2025年売却）</pre>
+    <p>第2世代：厳密には0件。Peschonのコンサルティング先経由で2件（後述）。</p>
+  </section>
+
+  <section>
+    <h2>FIRST GENERATION 第1世代 8件</h2>
+
+    <article class="entry">
+      <h3>No.1 Nigel Kinsman — Kinsman Eades（Napa Valley）</h3>
+      <p>2010年にAraujoへ入り日常醸造を担った。妻Shaeと2016年に初仕込み。単一畑Cabernet Sauvignonが軸で、Rhadamanthus 2021はThe Wine Independent 100点、Kodō 2021はVinous 100点。米国小売ではKodō 2023が$494.99（Cana Wine Co.、2026年12月18日確認）。日本ではCellar Door Aoyamaに¥38,500と¥77,000の掲載があり、系譜の中で日本で現実に買える数少ない1件だ。TOSSY所有のKodō 2022もこの系譜にある。</p>
+    </article>
+
+    <article class="entry">
+      <h3>No.2 Françoise Peschon — VHR, Vine Hill Ranch（Oakville）</h3>
+      <p>Phillips家が1959年から持つ畑で、2008年の自社初ヴィンテージからPeschonが醸造。VHR Cabernet Sauvignon 2021はThe Wine Independent 100点、Vinous 99点、米国小売$318（Merchant of Wine、同日確認）。日本は中川ワインが輸入元で、資料価格は2018年¥40,000、2019年¥48,000。安くはないが、母体の半額以下で同じ醸造家の手が入る。</p>
+    </article>
+
+    <article class="entry">
+      <h3>No.3 Araujo家 — Accendo Cellars（現Accendo Estate）</h3>
+      <p>売却翌月の2013年8月にBart、Daphne、Jaime、Gregが設立。白はPeschon、赤はKinsman、助言はRollandと、母体の布陣がそのまま移った。Cabernet Sauvignon 2021はJeb Dunnuck 100点、K&amp;L $349.95。ただし2025年6月にブランドと在庫が売却され、Araujo家の手を離れた。Kinsmanは醸造責任者として残っている。日本の小売検索では見つからず。</p>
+    </article>
+
+    <article class="entry">
+      <h3>No.4 Françoise Peschon — Drinkward Peschon（Napa Valley）</h3>
+      <p>Lisa Drinkwardとの共同設立で、初ヴィンテージ2000年、年1キュヴェのEntre Deux Mèresだけを造った。2021年が最終ヴィンテージで、火災と畑売却が理由と告知された。2021年はVinous 94点。ブランドが終わった以上、入手は二次流通のみで、日本の現行販売店は確認できなかった。系譜の名作が静かに閉じた。</p>
+    </article>
+
+    <article class="entry">
+      <h3>No.5 Françoise Peschon — Heimark Vineyard（Calistoga）</h3>
+      <p>1997年購入の畑が2016年に自社ラベルを始め、Peschonが醸造、Michael Wolfが栽培を担う。Estate Cabernet Sauvignon単一で、2019年はVinous 97点、2021年はJeb Dunnuck 97点。生産は年600ケース前後。米国小売価格は今回確認できず、日本の小売検索でも見つからなかった。母体と同じCalistogaで、距離は一番近い。</p>
+    </article>
+
+    <article class="entry">
+      <h3>No.6 Jennifer Williams — Zeitgeist Cellars（Napa Valley）</h3>
+      <p>2002年収穫期にAraujoとSpottswoodeを掛け持ちしたインターンで、在籍は短い。その点は割り引いて読むべきだ。夫Mark Porembskiと2005年にZeitgeistを始め、Sleeping Lady Vineyard Cabernet Sauvignon 2021はJeb Dunnuck 100点。Napa Valley Cabernet Sauvignon 2022は同94点で$90（TopFlight Wines）。日本流通は確認できず。</p>
+    </article>
+
+    <article class="entry">
+      <h3>No.7 Matt Taylor — Matt Taylor Wines（West Sonoma Coast）</h3>
+      <p>PeschonのアシスタントからAraujoの責任者になり、2010年ヴィンテージ後に退職。Occidental近郊Komorebi VineyardでPinot NoirとChardonnayを造り、初リリースは2016年Pinot Noir。Cuvée Kaela Pinot Noir 2020はJames Suckling 96点、$74.99。2020年からはInk Gradeの醸造責任者も兼ねる。Cabernetの母体からPinotへ振れた、系譜で一番の方向転換だ。</p>
+    </article>
+
+    <article class="entry">
+      <h3>No.8 Françoise Peschon — Matt Morris Wines（Napa Valley）</h3>
+      <p>写真家Matt Morris本人にAraujo勤務歴はない。2014年開始のCharbono専門ブランドが2017年に存続危機となり、Peschonが醸造を引き受けて系譜に入った。Tofanelli Vineyard Charbono 2019はDecanter 94点、K&amp;L $59.99。系譜で一番安く、一番変わり種。日本の小売検索では見つからず。</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>SECOND GENERATION 第2世代は厳密には0件</h2>
+    <p>Drinkward Peschon、VHR、Kinsman Eades、Accendoの元スタッフが独立した例は確認できなかった。どれも本人が現場まで担う小規模体制で、弟子が育つ前に本人が動いてしまう。枝が見えるのはPeschon個人の師弟を追った場合だけだ。コンサルティング先のCornell Vineyardsで育ったGraham WehmeierはDiamond Creekの醸造責任者になり（Volcanic Hill 2022はDecanter 97点、Vinous 97点）、Kelly Fleming WinesでPeschonと働いたRebecca GeorgeはMojave Winesを立ち上げた。この2件を第2世代相当として数える。どちらも日本の小売検索では見つからず。</p>
+  </section>
+
+  <section>
+    <h2>OUTSIDE THE LINEAGE 系譜の外側</h2>
+    <p class="table-label">表：</p>
+    <div class="table-wrap">
+      <table class="narrow">
+        <tbody>
+          <tr>
+            <td>Tony Soter / Mia Klein</td>
+            <td>初期コンサルタント。Etude（1982年）とSelene（1991年）はAraujoの派生ではない</td>
+          </tr>
+          <tr>
+            <td>Michel Rolland</td>
+            <td>ブレンド助言のコンサルタント。Accendoでも継続</td>
+          </tr>
+          <tr>
+            <td>David Abreu / Steve Matthiasson</td>
+            <td>栽培コンサルタント。Matthiasson自社ブランドは2003年開始で母体より前</td>
+          </tr>
+          <tr>
+            <td>Trois Noix</td>
+            <td>JaimeとGreg Araujoの並行プロジェクト（2013年設立）。2026年6月30日で生産終了との告知があるが、出典はLinkedInの会社ページのみで未確認</td>
+          </tr>
+          <tr>
+            <td>Cornell / Almacerro / Kelly Fleming</td>
+            <td>Peschonのコンサルティング先。日常醸造はElizabeth Tangney、Matilda Scottらが担う</td>
+          </tr>
+          <tr>
+            <td>Joseph Phelps時代の醸造家</td>
+            <td>Walter Schug、Craig WilliamsはEiseleの果実を使ったがAraujo従業員ではない。前史として別枠</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>RANKING ランキング（軽めに）</h2>
+    <ol class="ranking">
+      <li>Kinsman Eades（第1世代）— 100点級が並び、日本でも買える</li>
+      <li>VHR, Vine Hill Ranch（第1世代）— Peschonの本命、母体の半額以下</li>
+      <li>Accendo Estate（第1世代）— 布陣は母体そのもの、ただし2025年に売却</li>
+      <li>Drinkward Peschon（第1世代）— 2021年で終了した名作</li>
+      <li>Heimark Vineyard（第1世代）— 同じCalistoga、入手は難しい</li>
+      <li>Zeitgeist Cellars（第1世代）— $90で94点、ただし在籍はインターン</li>
+      <li>Matt Taylor Wines（第1世代）— Pinotへの方向転換が面白い</li>
+      <li>Matt Morris Wines（第1世代）— $59.99のCharbono、系譜の変わり種</li>
+    </ol>
+    <p>第2世代相当：Diamond Creek（Graham Wehmeier）、Mojave Wines（Rebecca George）</p>
+    <div class="verdict">
+      <p>母体に最も近い1件：Accendo。家族、Peschon、Kinsman、Rollandが揃った移行先だった。2025年の売却でその意味は薄れたので、今の距離で言えばKinsman Eadesが実質の後継だ。</p>
+      <p>今のうちに買える1本：日本で買うならKinsman Eades（Cellar Door Aoyama ¥38,500〜）かVHR（中川ワイン、資料価格¥40,000〜48,000）。どちらも気軽な値段ではない。安い代替は米国でMatt Morris Charbono $59.99、Zeitgeist $90だが、日本流通は確認できていない。</p>
+    </div>
+    <p class="closing">Araujoの系譜は、ワイナリー単位では意外なほど枝分かれしない。広がったのはPeschonという一人の醸造家を通じてで、Drinkward Peschonの終了、Accendoの売却と、元の形は今まさに散っていく。買うなら、散る前にKinsmanかVHRを押さえるのが順当だ。</p>
+  </section>
+
+  <section>
+    <h2>SOURCES 出典（2026年12月18日に読んだページ）</h2>
+    <p class="table-label">リンクリストとして以下を掲載：</p>
+    <ul class="sources">
+      <li><a href="https://eiselevineyard.com/history/">https://eiselevineyard.com/history/</a></li>
+      <li><a href="https://eiselevineyard.com/vineyard/">https://eiselevineyard.com/vineyard/</a></li>
+      <li><a href="https://thewineindependent.com/articles/eisele-vineyard-1971-2021/">https://thewineindependent.com/articles/eisele-vineyard-1971-2021/</a></li>
+      <li><a href="https://www.decanter.com/wine-news/chateau-latour-s-francois-pinault-buys-araujo-estate-in-napa-17246/">https://www.decanter.com/wine-news/chateau-latour-s-francois-pinault-buys-araujo-estate-in-napa-17246/</a></li>
+      <li><a href="https://shafervineyards.com/jaime-araujo">https://shafervineyards.com/jaime-araujo</a></li>
+      <li><a href="https://onthetrail.klwines.com/on-the-trail-blog/2020/8/12/accendo-cellars">https://onthetrail.klwines.com/on-the-trail-blog/2020/8/12/accendo-cellars</a></li>
+      <li><a href="https://vinehillranch.com/articles/2021-winemaker-of-the-year/">https://vinehillranch.com/articles/2021-winemaker-of-the-year/</a></li>
+      <li><a href="https://thewineindependent.com/articles/the-kinsman-eades-story/">https://thewineindependent.com/articles/the-kinsman-eades-story/</a></li>
+      <li><a href="https://www.napawineproject.com/drinkward-peschon/">https://www.napawineproject.com/drinkward-peschon/</a></li>
+      <li><a href="https://vinehillranch.com/wine-reviews/2021-vhr-cabernet-sauvignon-reviews/">https://vinehillranch.com/wine-reviews/2021-vhr-cabernet-sauvignon-reviews/</a></li>
+      <li><a href="https://nakagawa-wine.co.jp/winery/vine_hill_ranch.pdf">https://nakagawa-wine.co.jp/winery/vine_hill_ranch.pdf</a></li>
+      <li><a href="https://www.californiawineadvisors.com/reviews/heimark-vineyard-cabernet-2018/">https://www.californiawineadvisors.com/reviews/heimark-vineyard-cabernet-2018/</a></li>
+      <li><a href="https://www.napawineproject.com/matt-morris-wines/">https://www.napawineproject.com/matt-morris-wines/</a></li>
+      <li><a href="https://premierenapavalley.com/wine-lots/2023/3623164/ink-grade-third-circle-2022-cabernet-sauvignon">https://premierenapavalley.com/wine-lots/2023/3623164/ink-grade-third-circle-2022-cabernet-sauvignon</a></li>
+      <li><a href="https://zeitgeistcellars.com/news/">https://zeitgeistcellars.com/news/</a></li>
+      <li><a href="https://www.winespectator.com/articles/araujo-family-sells-accendo-winery">https://www.winespectator.com/articles/araujo-family-sells-accendo-winery</a></li>
+      <li><a href="https://cellardoorfinewine.jp/collections/kinsman-eades">https://cellardoorfinewine.jp/collections/kinsman-eades</a></li>
+      <li><a href="https://www.sotervineyards.com/founders/">https://www.sotervineyards.com/founders/</a></li>
+    </ul>
+  </section>
+
+  <footer></footer>
+
+</main>
+</body>
+</html>
